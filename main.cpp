@@ -140,3 +140,4 @@ int main(){
 */
 
 //Problem 8
+using namespace std;
